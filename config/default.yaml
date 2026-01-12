@@ -1,0 +1,40 @@
+# SGX configuration
+sgx:
+  base_url: "https://links.sgx.com/1.0.0/derivatives-historical"
+  max_retries: 3          # Maximum retry attempts
+  retry_delay: 5          # Delay between retries (seconds) 
+  timeout: 30             # Timeout for each request (seconds)
+  chunk_size: 8888        # Chunk size when downloading (bytes)
+# Cấu hình file
+files:
+  types:
+    - "WEBPXTICK_DT"
+    - "TickData_structure.dat"
+    - "TC" 
+    - "TC_structure.dat"
+  download_path: "data/downloads"    # Download path
+
+# Cấu hình lập lịch
+schedule:
+  daily_time: "15:30"               # Daily run time (SGT)
+  timezone: "Asia/Singapore"        # Timezone
+
+# Cấu hình phục hồi
+recovery:
+  max_retry_attempts: 5             # Maximum retry attempts for recovery
+  retry_interval_hours: 2           # Interval between recovery retries
+  cleanup_days: 30                  # Number of days to keep recovery records
+
+# Cấu hình logging  
+logging:
+  level: "INFO"                     # log level: DEBUG, INFO, WARNING, ERROR
+  file_path: "logs/sgx_downloader.log"
+  max_file_size: 10485760          # 10MB
+  backup_count: 5
+
+# Cấu hình index
+index:
+  file_path: "data/index/index_table.json"
+  update_interval_days: 7          # Update index table every 7 days
+  start_date: "2013-04-05"         # Start date with SGX data
+  start_url_id: 2755               # URL ID corresponding to start_date

@@ -1,0 +1,183 @@
+2026-01-12 22:54:53,587 - src.main - INFO - Starting SGX Downloader
+2026-01-12 22:54:53,589 - src.data.index_manager - INFO - Index file does not exist, creating new one
+2026-01-12 22:54:53,590 - src.main - INFO - Downloading files for date: 2025-01-12
+2026-01-12 22:54:53,590 - src.core.downloader - WARNING - 2025-01-12 non-business day. Cancelled.
+2026-01-12 22:54:53,590 - src.main - INFO - Finished downloading files
+2026-01-12 22:55:07,955 - src.main - INFO - Starting SGX Downloader
+2026-01-12 22:55:07,956 - src.data.index_manager - INFO - Index file does not exist, creating new one
+2026-01-12 22:55:07,957 - src.main - INFO - Downloading today's files: 2026-01-12
+2026-01-12 22:55:08,124 - src.core.downloader - INFO - Starting download for 2026-01-12
+2026-01-12 22:55:19,719 - src.core.downloader - INFO - Download successful: WEBPXTICK_DT
+2026-01-12 22:55:19,941 - src.core.downloader - INFO - Download successful: TickData_structure.dat
+2026-01-12 22:55:20,349 - src.core.downloader - INFO - Download successful: TC
+2026-01-12 22:55:20,717 - src.core.downloader - INFO - Download successful: TC_structure.dat
+2026-01-12 22:55:20,717 - src.core.downloader - INFO - Results: 4/4 file successfully downloaded for 2026-01-12
+2026-01-12 22:55:20,717 - src.main - INFO - Finished downloading files
+2026-01-12 22:56:55,480 - src.main - INFO - Starting SGX Downloader
+2026-01-12 22:56:55,482 - src.data.index_manager - INFO - Loaded 1 entries from index file
+2026-01-12 22:56:55,483 - src.main - INFO - Downloading today's files: 2026-01-12
+2026-01-12 22:56:55,642 - src.core.downloader - INFO - Starting download for 2026-01-12
+2026-01-12 22:56:55,643 - src.core.downloader - INFO - File đã tồn tại: WEBPXTICK_DT-20260112.zip
+2026-01-12 22:56:55,643 - src.core.downloader - INFO - Download successful: WEBPXTICK_DT
+2026-01-12 22:56:55,643 - src.core.downloader - INFO - File đã tồn tại: TickData_structure.dat
+2026-01-12 22:56:55,643 - src.core.downloader - INFO - Download successful: TickData_structure.dat
+2026-01-12 22:56:55,643 - src.core.downloader - INFO - File đã tồn tại: TC_20260112.txt
+2026-01-12 22:56:55,643 - src.core.downloader - INFO - Download successful: TC
+2026-01-12 22:56:55,644 - src.core.downloader - INFO - File đã tồn tại: TC_structure.dat
+2026-01-12 22:56:55,644 - src.core.downloader - INFO - Download successful: TC_structure.dat
+2026-01-12 22:56:55,644 - src.core.downloader - INFO - Results: 4/4 file successfully downloaded for 2026-01-12
+2026-01-12 22:56:55,644 - src.main - INFO - Finished downloading files
+2026-01-12 22:57:33,735 - src.main - INFO - Starting SGX Downloader
+2026-01-12 22:57:33,737 - src.data.index_manager - INFO - Loaded 1 entries from index file
+2026-01-12 22:57:33,737 - src.main - INFO - Downloading files for date: 2026-01-10
+2026-01-12 22:57:33,737 - src.core.downloader - WARNING - 2026-01-10 non-business day. Cancelled.
+2026-01-12 22:57:33,737 - src.main - INFO - Finished downloading files
+2026-01-12 22:57:46,406 - src.main - INFO - Starting SGX Downloader
+2026-01-12 22:57:46,408 - src.data.index_manager - INFO - Loaded 1 entries from index file
+2026-01-12 22:57:46,408 - src.main - INFO - Downloading files from 2026-01-08 to 2026-01-12
+2026-01-12 22:57:46,572 - src.core.downloader - INFO - Downloading files for 3 business days
+2026-01-12 22:57:46,572 - src.core.downloader - INFO - Processing date 2026-01-08
+2026-01-12 22:57:46,573 - src.core.downloader - INFO - Starting download for 2026-01-08
+2026-01-12 22:57:58,245 - src.core.downloader - INFO - Download successful: WEBPXTICK_DT
+2026-01-12 22:57:58,442 - src.core.downloader - INFO - Download successful: TickData_structure.dat
+2026-01-12 22:57:58,883 - src.core.downloader - INFO - Download successful: TC
+2026-01-12 22:57:59,211 - src.core.downloader - INFO - Download successful: TC_structure.dat
+2026-01-12 22:57:59,211 - src.core.downloader - INFO - Results: 4/4 file successfully downloaded for 2026-01-08
+2026-01-12 22:58:00,211 - src.core.downloader - INFO - Processing date 2026-01-09
+2026-01-12 22:58:00,213 - src.core.downloader - INFO - Starting download for 2026-01-09
+2026-01-12 22:58:09,425 - src.core.downloader - INFO - Download successful: WEBPXTICK_DT
+2026-01-12 22:58:09,569 - src.core.downloader - INFO - Download successful: TickData_structure.dat
+2026-01-12 22:58:10,004 - src.core.downloader - INFO - Download successful: TC
+2026-01-12 22:58:10,225 - src.core.downloader - INFO - Download successful: TC_structure.dat
+2026-01-12 22:58:10,225 - src.core.downloader - INFO - Results: 4/4 file successfully downloaded for 2026-01-09
+2026-01-12 22:58:11,226 - src.core.downloader - INFO - Processing date 2026-01-12
+2026-01-12 22:58:11,228 - src.core.downloader - INFO - Starting download for 2026-01-12
+2026-01-12 22:58:11,228 - src.core.downloader - INFO - File đã tồn tại: WEBPXTICK_DT-20260112.zip
+2026-01-12 22:58:11,228 - src.core.downloader - INFO - Download successful: WEBPXTICK_DT
+2026-01-12 22:58:11,228 - src.core.downloader - INFO - File đã tồn tại: TickData_structure.dat
+2026-01-12 22:58:11,228 - src.core.downloader - INFO - Download successful: TickData_structure.dat
+2026-01-12 22:58:11,229 - src.core.downloader - INFO - File đã tồn tại: TC_20260112.txt
+2026-01-12 22:58:11,229 - src.core.downloader - INFO - Download successful: TC
+2026-01-12 22:58:11,229 - src.core.downloader - INFO - File đã tồn tại: TC_structure.dat
+2026-01-12 22:58:11,229 - src.core.downloader - INFO - Download successful: TC_structure.dat
+2026-01-12 22:58:11,229 - src.core.downloader - INFO - Results: 4/4 file successfully downloaded for 2026-01-12
+2026-01-12 22:58:12,229 - src.main - INFO - Finished downloading files
+2026-01-12 22:58:31,171 - src.main - INFO - Starting SGX Downloader
+2026-01-12 22:58:31,186 - src.data.index_manager - INFO - Loaded 3 entries from index file
+2026-01-12 22:58:31,186 - src.main - INFO - Rebuilding index table...
+2026-01-12 22:58:31,186 - src.data.index_manager - INFO - Starting to rebuild index table...
+2026-01-12 22:59:05,898 - src.data.index_manager - INFO - Processed 100 entries...
+2026-01-12 22:59:33,319 - src.data.index_manager - INFO - Processed 200 entries...
+2026-01-12 23:00:07,896 - src.data.index_manager - INFO - Processed 300 entries...
+2026-01-12 23:00:36,749 - src.data.index_manager - INFO - Processed 400 entries...
+2026-01-12 23:01:02,293 - src.data.index_manager - INFO - Processed 500 entries...
+2026-01-12 23:01:33,535 - src.data.index_manager - INFO - Processed 600 entries...
+2026-01-12 23:02:04,836 - src.data.index_manager - INFO - Processed 700 entries...
+2026-01-12 23:02:35,600 - src.data.index_manager - INFO - Processed 800 entries...
+2026-01-12 23:02:53,550 - src.main - INFO - Starting SGX Downloader
+2026-01-12 23:02:53,553 - src.data.index_manager - INFO - Loaded 3 entries from index file
+2026-01-12 23:02:53,553 - src.main - INFO - Rebuilding index table...
+2026-01-12 23:02:53,553 - src.data.index_manager - INFO - Starting to rebuild index table...
+2026-01-12 23:03:27,463 - src.data.index_manager - INFO - Processed 100 entries...
+2026-01-12 23:03:51,725 - src.data.index_manager - INFO - Processed 200 entries...
+2026-01-12 23:04:26,142 - src.data.index_manager - INFO - Processed 300 entries...
+2026-01-12 23:04:56,669 - src.data.index_manager - INFO - Processed 400 entries...
+2026-01-12 23:05:27,275 - src.data.index_manager - INFO - Processed 500 entries...
+2026-01-12 23:05:50,877 - src.data.index_manager - INFO - Processed 600 entries...
+2026-01-12 23:06:24,788 - src.data.index_manager - INFO - Processed 700 entries...
+2026-01-12 23:06:50,381 - src.data.index_manager - INFO - Processed 800 entries...
+2026-01-12 23:07:23,194 - src.data.index_manager - INFO - Processed 900 entries...
+2026-01-12 23:07:51,335 - src.data.index_manager - INFO - Processed 1000 entries...
+2026-01-12 23:08:23,864 - src.data.index_manager - INFO - Processed 1100 entries...
+2026-01-12 23:08:49,421 - src.data.index_manager - INFO - Processed 1200 entries...
+2026-01-12 23:09:21,371 - src.data.index_manager - INFO - Processed 1300 entries...
+2026-01-12 23:09:51,008 - src.data.index_manager - INFO - Processed 1400 entries...
+2026-01-12 23:10:26,138 - src.data.index_manager - INFO - Processed 1500 entries...
+2026-01-12 23:10:54,893 - src.data.index_manager - INFO - Processed 1600 entries...
+2026-01-12 23:11:19,422 - src.data.index_manager - INFO - Processed 1700 entries...
+2026-01-12 23:11:47,696 - src.data.index_manager - INFO - Processed 1800 entries...
+2026-01-12 23:12:22,189 - src.data.index_manager - INFO - Processed 1900 entries...
+2026-01-12 23:12:53,866 - src.data.index_manager - INFO - Processed 2000 entries...
+2026-01-12 23:13:24,069 - src.data.index_manager - INFO - Processed 2100 entries...
+2026-01-12 23:13:55,597 - src.data.index_manager - INFO - Processed 2200 entries...
+2026-01-12 23:14:29,965 - src.data.index_manager - INFO - Processed 2300 entries...
+2026-01-12 23:15:00,524 - src.data.index_manager - INFO - Processed 2400 entries...
+2026-01-12 23:15:31,946 - src.data.index_manager - INFO - Processed 2500 entries...
+2026-01-12 23:16:02,928 - src.data.index_manager - INFO - Processed 2600 entries...
+2026-01-12 23:16:29,238 - src.data.index_manager - INFO - Processed 2700 entries...
+2026-01-12 23:16:55,034 - src.data.index_manager - INFO - Processed 2800 entries...
+2026-01-12 23:17:25,277 - src.data.index_manager - INFO - Processed 2900 entries...
+2026-01-12 23:17:56,548 - src.data.index_manager - INFO - Processed 3000 entries...
+2026-01-12 23:18:27,685 - src.data.index_manager - INFO - Processed 3100 entries...
+2026-01-12 23:19:01,576 - src.data.index_manager - INFO - Rebuilt index with 3191 entries
+2026-01-12 23:19:01,576 - src.main - INFO - Finished rebuilding index
+2026-01-12 23:20:35,614 - src.main - INFO - Starting SGX Downloader
+2026-01-12 23:20:35,647 - src.data.index_manager - INFO - Loaded 3191 entries from index file
+2026-01-12 23:20:35,647 - src.main - INFO - Retrying failed downloads...
+2026-01-12 23:20:35,647 - src.core.recovery - INFO - No files to retry
+2026-01-12 23:20:35,647 - src.main - INFO - Successfully retried 0 files
+2026-01-12 23:20:50,997 - src.main - INFO - Starting SGX Downloader
+2026-01-12 23:20:51,000 - src.data.index_manager - INFO - Loaded 3191 entries from index file
+2026-01-12 23:20:51,000 - src.main - INFO - Retrying failed downloads...
+2026-01-12 23:20:51,000 - src.core.recovery - INFO - No files to retry
+2026-01-12 23:20:51,000 - src.main - INFO - Successfully retried 0 files
+2026-01-12 23:25:13,168 - src.main - INFO - Starting SGX Downloader
+2026-01-12 23:25:13,171 - src.data.index_manager - INFO - Loaded 3191 entries from index file
+2026-01-12 23:25:13,171 - src.main - INFO - Downloading today's files: 2026-01-12
+2026-01-12 23:25:13,336 - src.core.downloader - INFO - Starting download for 2026-01-12
+2026-01-12 23:25:13,336 - src.core.downloader - INFO - File đã tồn tại: WEBPXTICK_DT-20260112.zip
+2026-01-12 23:25:13,336 - src.core.downloader - INFO - Download successful: WEBPXTICK_DT
+2026-01-12 23:25:13,337 - src.core.downloader - INFO - File đã tồn tại: TickData_structure.dat
+2026-01-12 23:25:13,337 - src.core.downloader - INFO - Download successful: TickData_structure.dat
+2026-01-12 23:25:13,337 - src.core.downloader - INFO - File đã tồn tại: TC_20260112.txt
+2026-01-12 23:25:13,337 - src.core.downloader - INFO - Download successful: TC
+2026-01-12 23:25:13,337 - src.core.downloader - INFO - File đã tồn tại: TC_structure.dat
+2026-01-12 23:25:13,337 - src.core.downloader - INFO - Download successful: TC_structure.dat
+2026-01-12 23:25:13,337 - src.core.downloader - INFO - Results: 4/4 file successfully downloaded for 2026-01-12
+2026-01-12 23:25:13,337 - src.main - INFO - Finished downloading files
+2026-01-12 23:32:05,260 - src.main - INFO - Starting SGX Downloader
+2026-01-12 23:32:05,263 - src.data.index_manager - INFO - Loaded 3191 entries from index file
+2026-01-12 23:32:05,263 - src.main - INFO - Downloading today's files: 2026-01-12
+2026-01-12 23:32:05,432 - src.core.downloader - INFO - Starting download for 2026-01-12
+2026-01-12 23:32:05,432 - src.core.downloader - INFO - File đã tồn tại: WEBPXTICK_DT-20260112.zip
+2026-01-12 23:32:05,433 - src.core.downloader - INFO - Download successful: WEBPXTICK_DT
+2026-01-12 23:32:05,433 - src.core.downloader - INFO - File đã tồn tại: TickData_structure.dat
+2026-01-12 23:32:05,433 - src.core.downloader - INFO - Download successful: TickData_structure.dat
+2026-01-12 23:32:05,433 - src.core.downloader - INFO - File đã tồn tại: TC_20260112.txt
+2026-01-12 23:32:05,433 - src.core.downloader - INFO - Download successful: TC
+2026-01-12 23:32:05,433 - src.core.downloader - INFO - File đã tồn tại: TC_structure.dat
+2026-01-12 23:32:05,433 - src.core.downloader - INFO - Download successful: TC_structure.dat
+2026-01-12 23:32:05,433 - src.core.downloader - INFO - Results: 4/4 file successfully downloaded for 2026-01-12
+2026-01-12 23:32:05,433 - src.main - INFO - Finished downloading files
+2026-01-12 23:32:29,861 - src.main - INFO - Starting SGX Downloader
+2026-01-12 23:32:29,863 - src.data.index_manager - INFO - Loaded 3191 entries from index file
+2026-01-12 23:32:29,864 - src.main - INFO - Downloading today's files: 2026-01-12
+2026-01-12 23:32:30,030 - src.core.downloader - INFO - Starting download for 2026-01-12
+2026-01-12 23:32:30,030 - src.core.downloader - INFO - File đã tồn tại: WEBPXTICK_DT-20260112.zip
+2026-01-12 23:32:30,030 - src.core.downloader - INFO - Download successful: WEBPXTICK_DT
+2026-01-12 23:32:30,030 - src.core.downloader - INFO - File đã tồn tại: TickData_structure.dat
+2026-01-12 23:32:30,030 - src.core.downloader - INFO - Download successful: TickData_structure.dat
+2026-01-12 23:32:30,030 - src.core.downloader - INFO - File đã tồn tại: TC_20260112.txt
+2026-01-12 23:32:30,030 - src.core.downloader - INFO - Download successful: TC
+2026-01-12 23:32:30,030 - src.core.downloader - INFO - File đã tồn tại: TC_structure.dat
+2026-01-12 23:32:30,030 - src.core.downloader - INFO - Download successful: TC_structure.dat
+2026-01-12 23:32:30,030 - src.core.downloader - INFO - Results: 4/4 file successfully downloaded for 2026-01-12
+2026-01-12 23:32:30,030 - src.main - INFO - Finished downloading files
+2026-01-13 00:08:54,014 - src.main - INFO - Starting SGX Downloader
+2026-01-13 00:08:54,017 - src.data.index_manager - INFO - Loaded 3191 entries from index file
+2026-01-13 00:08:54,017 - src.main - INFO - Rebuilding index table...
+2026-01-13 00:08:54,017 - src.main - INFO - Using fast rebuild mode (skip verification)
+2026-01-13 00:08:54,017 - src.data.index_manager - INFO - Starting fast rebuild index...
+2026-01-13 00:08:56,752 - src.data.index_manager - INFO - Fast rebuilt index with 3206 entries in 2.7s
+2026-01-13 00:08:56,752 - src.main - INFO - Finished rebuilding index
+2026-01-13 00:09:22,574 - src.main - INFO - Starting SGX Downloader
+2026-01-13 00:09:22,590 - src.data.index_manager - INFO - Loaded 3206 entries from index file
+2026-01-13 00:09:22,590 - src.main - INFO - Rebuilding index table...
+2026-01-13 00:09:22,591 - src.data.index_manager - INFO - Starting to rebuild index table...
+2026-01-13 00:13:00,905 - src.main - INFO - Starting SGX Downloader
+2026-01-13 00:13:00,908 - src.data.index_manager - INFO - Loaded 3206 entries from index file
+2026-01-13 00:13:00,908 - src.main - INFO - Rebuilding index table...
+2026-01-13 00:13:00,908 - src.main - INFO - Using fast rebuild mode (skip verification)
+2026-01-13 00:13:00,908 - src.data.index_manager - INFO - Starting fast rebuild index...
+2026-01-13 00:13:03,554 - src.data.index_manager - INFO - Fast rebuilt index with 3206 entries in 2.6s
+2026-01-13 00:13:03,554 - src.main - INFO - Finished rebuilding index
